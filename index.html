@@ -1,64 +1,79 @@
----
----
 <!DOCTYPE html>
-<html dir="ltr" lang="en">
+<!--
+  Retirement notice for keemei.qiime2.org, served by GitHub Pages from the
+  gh-pages branch. Plain HTML with no build step (.nojekyll); styled after the
+  docs.qiime2.org not-found page. 404.html sends any other path here.
+-->
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title }}</title>
-	<meta name="keywords" content="{{ site.keywords }}">
-	<meta name="description" content="{{ site.description }}">
-  <link rel="stylesheet" href="combo.css">
-  <link href='https://fonts.googleapis.com/css?family=Raleway:400,300,700' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
-  {% if site.favicon %}<link rel="shortcut icon" href="{{ site.favicon }}" type="image/x-icon">{% endif %}
-	{% if site.touch_icon %}<link rel="apple-touch-icon" href="{{ site.touch_icon }}">{% endif %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Keemei, the Google Sheets add-on for validating QIIME 2 metadata files, has been retired. QIIME 2 itself validates metadata files.">
+<title>Keemei has been retired</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+	body {
+		padding: 20px;
+		font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'Courier New', monospace;
+		background-color: #DDD9D9;
+		color: #222;
+		line-height: 1.5;
+	}
+	#content {
+		max-width: 760px;
+	}
+	header img {
+		max-width: 100%;
+		height: auto;
+	}
+	h1 {
+		font-size: 1.6em;
+		margin-top: 1em;
+	}
+	h2 {
+		font-size: 1.15em;
+		margin-top: 2em;
+		margin-bottom: 0.25em;
+	}
+	a {
+		color: #1f6feb;
+	}
+	code {
+		background-color: #cfcaca;
+		padding: 1px 4px;
+		border-radius: 3px;
+		font-size: 0.95em;
+		overflow-wrap: anywhere;
+	}
+	.citation {
+		margin-left: 1.5em;
+		overflow-wrap: anywhere;
+	}
+</style>
 </head>
 <body>
-  <div id="main">
+	<header>
+		<img src="/img/keemei-logo.png" width="96" height="96" alt="Keemei logo">
+	</header>
 
-    <nav><ul>
-      {% for node in site.posts reversed %}
-        {% capture id %}{{ node.id | remove:'/' | downcase }}{% endcapture %}
-        <li class="p-{{id}}"><a href="#{{id}}">{{node.title}}</a></li>
-      {% endfor %}
-    </ul></nav>
+	<div id="content">
 
+	<h1>Keemei has been retired</h1>
+	<p>Keemei was a <a href="https://www.google.com/sheets/about/">Google Sheets</a> add-on for validating tabular bioinformatics file formats, including <a href="https://qiime2.org">QIIME 2</a> <a href="https://news.rachis.org/en/latest/glossary/#term-metadata">metadata</a> files. It is no longer developed or maintained, and it no longer works.</p>
 
-    {% for page in site.posts reversed %}
-      {% capture id %}{{ page.id | remove:'/' | downcase }}{% endcapture %}
-      <div id="{{id}}" class="section p-{{id}}">
-        {% if page.icon %}
-        <div class="subtlecircle sectiondivider imaged">
-          <img src="{{page.icon}}" alt="section icon" />
-          <h5 class="icon-title">{{ page.title }}</h5>
-        </div>
-        {% elsif page.fa-icon %}
-        <div class="subtlecircle sectiondivider faicon">
-          <span class="fa-stack">
-            <i class="fa fa-circle fa-stack-2x"></i>
-            <i class="fa fa-{{ page.fa-icon }} fa-stack-1x"></i>
-          </span>
-          <h5 class="icon-title">{{ page.title }}</h5>
-        </div>
-        {% endif %}
-        <div class="container {{ page.style }}">
-          {{ page.content }}
-        </div>
-      </div>
-    {% endfor %}
+	<h2>Need to validate QIIME 2 metadata?</h2>
+	<p>Follow <a href="https://use.qiime2.org/en/stable/how-to-guides/validate-metadata/">How to validate metadata</a>, which shows how to check a metadata file with <a href="https://news.rachis.org/en/latest/glossary/#term-qiime-2">QIIME 2</a> itself.</p>
+	<p>If you have questions, ask on the <a href="https://forum.qiime2.org">QIIME 2 Forum</a>.</p>
 
+	<h2>Citing Keemei</h2>
+	<p>If you used Keemei in published research, please cite:</p>
+	<p class="citation"><strong>Keemei: cloud-based validation of tabular bioinformatics file formats in Google Sheets.</strong><br>
+	Rideout JR, Chase JH, Bolyen E, Ackermann G, González A, Knight R, Caporaso JG.<br>
+	GigaScience. 2016;5:27. <a href="https://doi.org/10.1186/s13742-016-0133-6">https://doi.org/10.1186/s13742-016-0133-6</a></p>
 
-    <div id="footer" class="section text-white">
-      <div class="container">
-        {% capture foottext %} {% include footer.md %} {% endcapture %}
-        {{ foottext | markdownify }}
-      </div>
-    </div>
-  </div>
+	<h2>Source code</h2>
+	<p>Keemei's source code remains available at <a href="https://github.com/qiime2/Keemei">github.com/qiime2/Keemei</a>.</p>
 
-{% include analytics.html %}
+	</div>
 </body>
-<script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
-<script src="site.js"></script>
 </html>

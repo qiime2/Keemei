@@ -2,13 +2,16 @@
 
 *Validate tabular bioinformatics file formats in Google Sheets*
 
-Keemei (canonically pronounced *key may*) is an open source [Google Sheets](http://www.google.com/sheets/about/) add-on for validating tabular bioinformatics file formats, including [QIIME 2](https://qiime2.org/) metadata files.
+> [!WARNING]
+> Keemei has been retired: it is no longer developed or maintained, and it no longer works.
+> To validate [QIIME 2](https://qiime2.org) [metadata](https://news.rachis.org/en/latest/glossary/#term-metadata) files, follow [How to validate metadata](https://use.qiime2.org/en/stable/how-to-guides/validate-metadata/).
+> This repository is kept, read-only, as a record.
 
-To get started using Keemei, visit [keemei.qiime2.org](https://keemei.qiime2.org).
+Keemei (canonically pronounced *key may*) was an open source [Google Sheets](http://www.google.com/sheets/about/) add-on for validating tabular bioinformatics file formats, including [QIIME 2](https://news.rachis.org/en/latest/glossary/#term-qiime-2) metadata files.
 
 ## Citation
 
-If you use Keemei for any published research, please include the following citation:
+If you used Keemei for any published research, please include the following citation:
 
 > **Keemei: cloud-based validation of tabular bioinformatics file formats in Google Sheets.**
 > Rideout JR, Chase JH, Bolyen E, Ackermann G, González A, Knight R, Caporaso JG.
@@ -24,4 +27,4 @@ Keemei uses and distributes [Moment.js](http://momentjs.com/), available under t
 
 ## Credits
 
-Keemei is a [QIIME 2](https://qiime2.org) project developed by the [Caporaso Lab](http://caporasolab.us). See the full list of Keemei's contributors [on GitHub](https://github.com/qiime2/Keemei/graphs/contributors). Keemei was originally developed by Jai Ram Rideout ([@jairideout](https://github.com/jairideout)) in the [Caporaso Lab](http://caporasolab.us). Keemei's logo was created by John Chase ([@johnchase](https://github.com/johnchase)).
+Keemei was a [QIIME 2](https://qiime2.org) project developed by the [Caporaso Lab](https://www.caplab.dev). See the full list of Keemei's contributors [on GitHub](https://github.com/qiime2/Keemei/graphs/contributors). Keemei was originally developed by Jai Ram Rideout ([@jairideout](https://github.com/jairideout)) in the [Caporaso Lab](https://www.caplab.dev). Keemei's logo was created by John Chase ([@johnchase](https://github.com/johnchase)).
